@@ -28,7 +28,7 @@
 <header class="top">
   <div class="top-inner">
     <div class="brand">mdesk<span>自选股事件与决策工作台</span></div>
-    <div class="stamp">数据截至 2026-12-01　生成于 2026-12-01 11:04</div>
+    <div class="stamp">数据截至 2026-12-02　生成于 2026-12-02 17:43</div>
   </div>
   <nav class="tabs">
     <span class="group-label">关注</span>
@@ -58,7 +58,7 @@
 
 <h1>规则评估</h1>
 <p class="lede">
-  报告期 2024-12-02 至 2026-12-01（首期，覆盖全部采集窗口）　共监控 35 只标的、22 条校验规则。
+  报告期 2024-12-02 至 2026-12-02（首期，覆盖全部采集窗口）　共监控 35 只标的、22 条校验规则。
   本报告由系统自动汇总，结论与改进建议部分需要人工补充。
 </p>
 
@@ -66,27 +66,27 @@
 <div class="tiles">
   <div class="tile"><div class="k">采集成功率</div><div class="v">100%</div>
     <div class="sub">35/35 个数据集</div></div>
-  <div class="tile"><div class="k">行情数据量</div><div class="v">19,826</div>
+  <div class="tile"><div class="k">行情数据量</div><div class="v">19,869</div>
     <div class="sub">日线行数</div></div>
   <div class="tile"><div class="k">公司行动</div><div class="v">123</div>
     <div class="sub">近两年</div></div>
-  <div class="tile"><div class="k">异常总数</div><div class="v">342</div>
-    <div class="sub">P0 154 · P1 175 · P2 13</div></div>
-  <div class="tile"><div class="k">异常率</div><div class="v">1.725%</div>
+  <div class="tile"><div class="k">异常总数</div><div class="v">345</div>
+    <div class="sub">P0 152 · P1 179 · P2 14</div></div>
+  <div class="tile"><div class="k">异常率</div><div class="v">1.736%</div>
     <div class="sub">异常条数 ÷ 行情行数</div></div>
 </div>
 
 <h2>二、跨期度量</h2>
 <div class="tiles">
-  <div class="tile"><div class="k">本期命中</div><div class="v">342</div>
+  <div class="tile"><div class="k">本期命中</div><div class="v">345</div>
     <div class="sub">无上期快照，本次是第一期</div></div>
   <div class="tile"><div class="k">已关闭</div><div class="v">3</div>
     <div class="sub">explained 2 · fixed 0
       · ignored 1</div></div>
-  <div class="tile"><div class="k">未关闭</div><div class="v">339</div>
+  <div class="tile"><div class="k">未关闭</div><div class="v">342</div>
     <div class="sub">待下期对比</div></div>
   <div class="tile"><div class="k">平均关闭时长</div>
-    <div class="v">-2560.6
+    <div class="v">-2591.2
       </div>
     <div class="sub">小时，样本 3 条
       </div></div>
@@ -115,7 +115,7 @@
   <td class="mono">DQ-SRC-001</td>
   <td>两源收盘价不一致</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="num">145</td>
+  <td class="num">143</td>
   <td class="num">0</td>
   <td class="num dim">0</td>
   <td class="num dim">0</td>
@@ -128,7 +128,7 @@
   <td class="mono">DQ-SRC-002</td>
   <td>两源成交量差异过大</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="num">145</td>
+  <td class="num">143</td>
   <td class="num">0</td>
   <td class="num dim">0</td>
   <td class="num dim">0</td>
@@ -154,7 +154,20 @@
   <td class="mono">DQ-PRC-004</td>
   <td>交易日序列断档</td>
   <td><span class="sev P2">P2</span></td>
-  <td class="num">6</td>
+  <td class="num">7</td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num dim">0</td>
+  <td class="num dim">0</td>
+  <td class="num">不可计算</td>
+  <td class="dim wide">已判定 0 条，不足 5 条，不给比率</td>
+</tr>
+
+<tr>
+  <td class="mono">DQ-SRC-003</td>
+  <td>交易日在两源间不一致</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="num">7</td>
   <td class="num">0</td>
   <td class="num dim">0</td>
   <td class="num dim">0</td>
@@ -180,7 +193,7 @@
   <td class="mono">DQ-PRC-001</td>
   <td>OHLC 逻辑越界</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="num">6</td>
+  <td class="num">5</td>
   <td class="num">0</td>
   <td class="num dim">0</td>
   <td class="num dim">0</td>
@@ -193,7 +206,7 @@
   <td class="mono">DQ-CA-004</td>
   <td>自算复权序列整体偏离</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="num">4</td>
+  <td class="num">3</td>
   <td class="num">0</td>
   <td class="num dim">0</td>
   <td class="num dim">0</td>
@@ -229,6 +242,19 @@
 </tr>
 
 <tr>
+  <td class="mono">DQ-CRS-001</td>
+  <td>跨市场折算价差超阈值</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="num">1</td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num dim">0</td>
+  <td class="num dim">0</td>
+  <td class="num">不可计算</td>
+  <td class="dim wide">已判定 0 条，不足 5 条，不给比率</td>
+</tr>
+
+<tr>
   <td class="mono">DQ-FUN-003</td>
   <td>估值指标极端值</td>
   <td><span class="sev P2">P2</span></td>
@@ -255,11 +281,11 @@
 </figcaption>
 
 <h2>三、异常按域分布</h2>
-<svg viewBox="0 0 880 198" width="880" height="198" role="img"><g><title>source 域命中 290 条</title><text x="210" y="19" text-anchor="end" font-size="12" fill="var(--ink-2)">source（跨源比对域）</text><path d="M222,8 H814.0 A4,4 0 0 1 818.0,12 V18 A4,4 0 0 1 814.0,22 H222 Z" fill="var(--series-1)"/><text x="826.0" y="19" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">290</text></g><g><title>price 域命中 42 条</title><text x="210" y="45" text-anchor="end" font-size="12" fill="var(--ink-2)">price（行情域）</text><path d="M222,34 H304.31724137931036 A4,4 0 0 1 308.31724137931036,38 V44 A4,4 0 0 1 304.31724137931036,48 H222 Z" fill="var(--series-1)"/><text x="316.31724137931036" y="45" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">42</text></g><g><title>corp_action 域命中 7 条</title><text x="210" y="71" text-anchor="end" font-size="12" fill="var(--ink-2)">corp_action（公司行动域）</text><path d="M222,60 H232.38620689655173 A4,4 0 0 1 236.38620689655173,64 V70 A4,4 0 0 1 232.38620689655173,74 H222 Z" fill="var(--series-1)"/><text x="244.38620689655173" y="71" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">7</text></g><g><title>fundamental 域命中 3 条</title><text x="210" y="97" text-anchor="end" font-size="12" fill="var(--ink-2)">fundamental（基本面域）</text><path d="M222,86 H224.16551724137932 A4,4 0 0 1 228.16551724137932,90 V96 A4,4 0 0 1 224.16551724137932,100 H222 Z" fill="var(--series-1)"/><text x="236.16551724137932" y="97" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">3</text></g><g><title>ref 域命中 0 条</title><text x="210" y="123" text-anchor="end" font-size="12" fill="var(--ink-2)">ref（主数据域）</text><path d="M222,112 H222.0 A1.5,1.5 0 0 1 223.5,113.5 V124.5 A1.5,1.5 0 0 1 222.0,126 H222 Z" fill="var(--series-1)"/><text x="231.5" y="123" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">0</text></g><g><title>cross 域命中 0 条</title><text x="210" y="149" text-anchor="end" font-size="12" fill="var(--ink-2)">cross（跨市场域）</text><path d="M222,138 H222.0 A1.5,1.5 0 0 1 223.5,139.5 V150.5 A1.5,1.5 0 0 1 222.0,152 H222 Z" fill="var(--series-1)"/><text x="231.5" y="149" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">0</text></g><g><title>ops 域命中 0 条</title><text x="210" y="175" text-anchor="end" font-size="12" fill="var(--ink-2)">ops（作业域）</text><path d="M222,164 H222.0 A1.5,1.5 0 0 1 223.5,165.5 V176.5 A1.5,1.5 0 0 1 222.0,178 H222 Z" fill="var(--series-1)"/><text x="231.5" y="175" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">0</text></g><line x1="222" y1="4" x2="222" y2="194" stroke="var(--axis)" stroke-width="1"/></svg>
+<svg viewBox="0 0 880 198" width="880" height="198" role="img"><g><title>source 域命中 293 条</title><text x="210" y="19" text-anchor="end" font-size="12" fill="var(--ink-2)">source（跨源比对域）</text><path d="M222,8 H814.0 A4,4 0 0 1 818.0,12 V18 A4,4 0 0 1 814.0,22 H222 Z" fill="var(--series-1)"/><text x="826.0" y="19" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">293</text></g><g><title>price 域命中 42 条</title><text x="210" y="45" text-anchor="end" font-size="12" fill="var(--ink-2)">price（行情域）</text><path d="M222,34 H303.4334470989761 A4,4 0 0 1 307.4334470989761,38 V44 A4,4 0 0 1 303.4334470989761,48 H222 Z" fill="var(--series-1)"/><text x="315.4334470989761" y="45" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">42</text></g><g><title>corp_action 域命中 6 条</title><text x="210" y="71" text-anchor="end" font-size="12" fill="var(--ink-2)">corp_action（公司行动域）</text><path d="M222,60 H230.20477815699658 A4,4 0 0 1 234.20477815699658,64 V70 A4,4 0 0 1 230.20477815699658,74 H222 Z" fill="var(--series-1)"/><text x="242.20477815699658" y="71" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">6</text></g><g><title>fundamental 域命中 3 条</title><text x="210" y="97" text-anchor="end" font-size="12" fill="var(--ink-2)">fundamental（基本面域）</text><path d="M222,86 H224.1023890784983 A4,4 0 0 1 228.1023890784983,90 V96 A4,4 0 0 1 224.1023890784983,100 H222 Z" fill="var(--series-1)"/><text x="236.1023890784983" y="97" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">3</text></g><g><title>cross 域命中 1 条</title><text x="210" y="123" text-anchor="end" font-size="12" fill="var(--ink-2)">cross（跨市场域）</text><path d="M222,112 H222.0 A2.0341296928327646,2.0341296928327646 0 0 1 224.03412969283278,114.03412969283276 V123.96587030716724 A2.0341296928327646,2.0341296928327646 0 0 1 222.0,126 H222 Z" fill="var(--series-1)"/><text x="232.03412969283278" y="123" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>ref 域命中 0 条</title><text x="210" y="149" text-anchor="end" font-size="12" fill="var(--ink-2)">ref（主数据域）</text><path d="M222,138 H222.0 A1.5,1.5 0 0 1 223.5,139.5 V150.5 A1.5,1.5 0 0 1 222.0,152 H222 Z" fill="var(--series-1)"/><text x="231.5" y="149" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">0</text></g><g><title>ops 域命中 0 条</title><text x="210" y="175" text-anchor="end" font-size="12" fill="var(--ink-2)">ops（作业域）</text><path d="M222,164 H222.0 A1.5,1.5 0 0 1 223.5,165.5 V176.5 A1.5,1.5 0 0 1 222.0,178 H222 Z" fill="var(--series-1)"/><text x="231.5" y="175" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">0</text></g><line x1="222" y1="4" x2="222" y2="194" stroke="var(--axis)" stroke-width="1"/></svg>
 <figcaption>横轴为命中条数。域的划分对应规则说明的分组。</figcaption>
 
 <h2>四、异常按标的分布</h2>
-<svg viewBox="0 0 880 688" width="880" height="688" role="img"><g><title>闪迪 命中 157 条</title><text x="210" y="19" text-anchor="end" font-size="12" fill="var(--ink-2)">闪迪</text><path d="M222,8 H814.0 A4,4 0 0 1 818.0,12 V18 A4,4 0 0 1 814.0,22 H222 Z" fill="var(--series-1)"/><text x="826.0" y="19" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">157</text></g><g><title>iShares 半导体 ETF 命中 136 条</title><text x="210" y="43" text-anchor="end" font-size="12" fill="var(--ink-2)">iShares 半导体 ETF</text><path d="M222,32 H734.2802547770701 A4,4 0 0 1 738.2802547770701,36 V42 A4,4 0 0 1 734.2802547770701,46 H222 Z" fill="var(--series-1)"/><text x="746.2802547770701" y="43" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">136</text></g><g><title>HK 命中 6 条</title><text x="210" y="67" text-anchor="end" font-size="12" fill="var(--ink-2)">HK</text><path d="M222,56 H240.77707006369428 A4,4 0 0 1 244.77707006369428,60 V66 A4,4 0 0 1 240.77707006369428,70 H222 Z" fill="var(--series-1)"/><text x="252.77707006369428" y="67" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">6</text></g><g><title>阿里巴巴-W 命中 4 条</title><text x="210" y="91" text-anchor="end" font-size="12" fill="var(--ink-2)">阿里巴巴-W</text><path d="M222,80 H233.18471337579618 A4,4 0 0 1 237.18471337579618,84 V90 A4,4 0 0 1 233.18471337579618,94 H222 Z" fill="var(--series-1)"/><text x="245.18471337579618" y="91" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">4</text></g><g><title>汇丰控股 命中 4 条</title><text x="210" y="115" text-anchor="end" font-size="12" fill="var(--ink-2)">汇丰控股</text><path d="M222,104 H233.18471337579618 A4,4 0 0 1 237.18471337579618,108 V114 A4,4 0 0 1 233.18471337579618,118 H222 Z" fill="var(--series-1)"/><text x="245.18471337579618" y="115" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">4</text></g><g><title>中芯国际 A 命中 4 条</title><text x="210" y="139" text-anchor="end" font-size="12" fill="var(--ink-2)">中芯国际 A</text><path d="M222,128 H233.18471337579618 A4,4 0 0 1 237.18471337579618,132 V138 A4,4 0 0 1 233.18471337579618,142 H222 Z" fill="var(--series-1)"/><text x="245.18471337579618" y="139" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">4</text></g><g><title>泡泡玛特 命中 3 条</title><text x="210" y="163" text-anchor="end" font-size="12" fill="var(--ink-2)">泡泡玛特</text><path d="M222,152 H229.38853503184714 A4,4 0 0 1 233.38853503184714,156 V162 A4,4 0 0 1 229.38853503184714,166 H222 Z" fill="var(--series-1)"/><text x="241.38853503184714" y="163" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">3</text></g><g><title>迪士尼 命中 3 条</title><text x="210" y="187" text-anchor="end" font-size="12" fill="var(--ink-2)">迪士尼</text><path d="M222,176 H229.38853503184714 A4,4 0 0 1 233.38853503184714,180 V186 A4,4 0 0 1 229.38853503184714,190 H222 Z" fill="var(--series-1)"/><text x="241.38853503184714" y="187" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">3</text></g><g><title>智谱 命中 2 条</title><text x="210" y="211" text-anchor="end" font-size="12" fill="var(--ink-2)">智谱</text><path d="M222,200 H225.59235668789808 A4,4 0 0 1 229.59235668789808,204 V210 A4,4 0 0 1 225.59235668789808,214 H222 Z" fill="var(--series-1)"/><text x="237.59235668789808" y="211" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>AMD 命中 2 条</title><text x="210" y="235" text-anchor="end" font-size="12" fill="var(--ink-2)">AMD</text><path d="M222,224 H225.59235668789808 A4,4 0 0 1 229.59235668789808,228 V234 A4,4 0 0 1 225.59235668789808,238 H222 Z" fill="var(--series-1)"/><text x="237.59235668789808" y="235" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>美的集团 A 命中 2 条</title><text x="210" y="259" text-anchor="end" font-size="12" fill="var(--ink-2)">美的集团 A</text><path d="M222,248 H225.59235668789808 A4,4 0 0 1 229.59235668789808,252 V258 A4,4 0 0 1 225.59235668789808,262 H222 Z" fill="var(--series-1)"/><text x="237.59235668789808" y="259" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>台积电 命中 2 条</title><text x="210" y="283" text-anchor="end" font-size="12" fill="var(--ink-2)">台积电</text><path d="M222,272 H225.59235668789808 A4,4 0 0 1 229.59235668789808,276 V282 A4,4 0 0 1 225.59235668789808,286 H222 Z" fill="var(--series-1)"/><text x="237.59235668789808" y="283" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>阿斯麦 命中 2 条</title><text x="210" y="307" text-anchor="end" font-size="12" fill="var(--ink-2)">阿斯麦</text><path d="M222,296 H225.59235668789808 A4,4 0 0 1 229.59235668789808,300 V306 A4,4 0 0 1 225.59235668789808,310 H222 Z" fill="var(--series-1)"/><text x="237.59235668789808" y="307" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>优必选 命中 1 条</title><text x="210" y="331" text-anchor="end" font-size="12" fill="var(--ink-2)">优必选</text><path d="M222,320 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,323.79617834394907 V330.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,334 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="331" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>中国石油股份 命中 1 条</title><text x="210" y="355" text-anchor="end" font-size="12" fill="var(--ink-2)">中国石油股份</text><path d="M222,344 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,347.79617834394907 V354.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,358 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="355" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>华虹半导体 命中 1 条</title><text x="210" y="379" text-anchor="end" font-size="12" fill="var(--ink-2)">华虹半导体</text><path d="M222,368 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,371.79617834394907 V378.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,382 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="379" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Circle 命中 1 条</title><text x="210" y="403" text-anchor="end" font-size="12" fill="var(--ink-2)">Circle</text><path d="M222,392 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,395.79617834394907 V402.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,406 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="403" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Nebius 命中 1 条</title><text x="210" y="427" text-anchor="end" font-size="12" fill="var(--ink-2)">Nebius</text><path d="M222,416 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,419.79617834394907 V426.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,430 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="427" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Celsius 命中 1 条</title><text x="210" y="451" text-anchor="end" font-size="12" fill="var(--ink-2)">Celsius</text><path d="M222,440 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,443.79617834394907 V450.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,454 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="451" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>恒瑞医药 A 命中 1 条</title><text x="210" y="475" text-anchor="end" font-size="12" fill="var(--ink-2)">恒瑞医药 A</text><path d="M222,464 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,467.79617834394907 V474.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,478 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="475" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>紫金矿业 A 命中 1 条</title><text x="210" y="499" text-anchor="end" font-size="12" fill="var(--ink-2)">紫金矿业 A</text><path d="M222,488 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,491.79617834394907 V498.20382165605093 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,502 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="499" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Oklo 命中 1 条</title><text x="210" y="523" text-anchor="end" font-size="12" fill="var(--ink-2)">Oklo</text><path d="M222,512 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,515.796178343949 V522.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,526 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="523" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>苹果 命中 1 条</title><text x="210" y="547" text-anchor="end" font-size="12" fill="var(--ink-2)">苹果</text><path d="M222,536 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,539.796178343949 V546.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,550 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="547" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>英伟达 命中 1 条</title><text x="210" y="571" text-anchor="end" font-size="12" fill="var(--ink-2)">英伟达</text><path d="M222,560 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,563.796178343949 V570.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,574 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="571" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>小鹏汽车-W 命中 1 条</title><text x="210" y="595" text-anchor="end" font-size="12" fill="var(--ink-2)">小鹏汽车-W</text><path d="M222,584 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,587.796178343949 V594.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,598 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="595" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Lumentum 命中 1 条</title><text x="210" y="619" text-anchor="end" font-size="12" fill="var(--ink-2)">Lumentum</text><path d="M222,608 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,611.796178343949 V618.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,622 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="619" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>雅诗兰黛 命中 1 条</title><text x="210" y="643" text-anchor="end" font-size="12" fill="var(--ink-2)">雅诗兰黛</text><path d="M222,632 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,635.796178343949 V642.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,646 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="643" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>谷歌-A 命中 1 条</title><text x="210" y="667" text-anchor="end" font-size="12" fill="var(--ink-2)">谷歌-A</text><path d="M222,656 H222.0 A3.7961783439490446,3.7961783439490446 0 0 1 225.79617834394904,659.796178343949 V666.203821656051 A3.7961783439490446,3.7961783439490446 0 0 1 222.0,670 H222 Z" fill="var(--series-1)"/><text x="233.79617834394904" y="667" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><line x1="222" y1="4" x2="222" y2="684" stroke="var(--axis)" stroke-width="1"/></svg>
+<svg viewBox="0 0 880 688" width="880" height="688" role="img"><g><title>闪迪 命中 162 条</title><text x="210" y="19" text-anchor="end" font-size="12" fill="var(--ink-2)">闪迪</text><path d="M222,8 H814.0 A4,4 0 0 1 818.0,12 V18 A4,4 0 0 1 814.0,22 H222 Z" fill="var(--series-1)"/><text x="826.0" y="19" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">162</text></g><g><title>iShares 半导体 ETF 命中 134 条</title><text x="210" y="43" text-anchor="end" font-size="12" fill="var(--ink-2)">iShares 半导体 ETF</text><path d="M222,32 H710.9876543209876 A4,4 0 0 1 714.9876543209876,36 V42 A4,4 0 0 1 710.9876543209876,46 H222 Z" fill="var(--series-1)"/><text x="722.9876543209876" y="43" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">134</text></g><g><title>HK 命中 6 条</title><text x="210" y="67" text-anchor="end" font-size="12" fill="var(--ink-2)">HK</text><path d="M222,56 H240.07407407407408 A4,4 0 0 1 244.07407407407408,60 V66 A4,4 0 0 1 240.07407407407408,70 H222 Z" fill="var(--series-1)"/><text x="252.07407407407408" y="67" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">6</text></g><g><title>汇丰控股 命中 4 条</title><text x="210" y="91" text-anchor="end" font-size="12" fill="var(--ink-2)">汇丰控股</text><path d="M222,80 H232.71604938271605 A4,4 0 0 1 236.71604938271605,84 V90 A4,4 0 0 1 232.71604938271605,94 H222 Z" fill="var(--series-1)"/><text x="244.71604938271605" y="91" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">4</text></g><g><title>中芯国际 A 命中 4 条</title><text x="210" y="115" text-anchor="end" font-size="12" fill="var(--ink-2)">中芯国际 A</text><path d="M222,104 H232.71604938271605 A4,4 0 0 1 236.71604938271605,108 V114 A4,4 0 0 1 232.71604938271605,118 H222 Z" fill="var(--series-1)"/><text x="244.71604938271605" y="115" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">4</text></g><g><title>阿里巴巴-W 命中 4 条</title><text x="210" y="139" text-anchor="end" font-size="12" fill="var(--ink-2)">阿里巴巴-W</text><path d="M222,128 H232.71604938271605 A4,4 0 0 1 236.71604938271605,132 V138 A4,4 0 0 1 232.71604938271605,142 H222 Z" fill="var(--series-1)"/><text x="244.71604938271605" y="139" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">4</text></g><g><title>泡泡玛特 命中 3 条</title><text x="210" y="163" text-anchor="end" font-size="12" fill="var(--ink-2)">泡泡玛特</text><path d="M222,152 H229.03703703703704 A4,4 0 0 1 233.03703703703704,156 V162 A4,4 0 0 1 229.03703703703704,166 H222 Z" fill="var(--series-1)"/><text x="241.03703703703704" y="163" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">3</text></g><g><title>迪士尼 命中 3 条</title><text x="210" y="187" text-anchor="end" font-size="12" fill="var(--ink-2)">迪士尼</text><path d="M222,176 H229.03703703703704 A4,4 0 0 1 233.03703703703704,180 V186 A4,4 0 0 1 229.03703703703704,190 H222 Z" fill="var(--series-1)"/><text x="241.03703703703704" y="187" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">3</text></g><g><title>小鹏汽车-W 命中 2 条</title><text x="210" y="211" text-anchor="end" font-size="12" fill="var(--ink-2)">小鹏汽车-W</text><path d="M222,200 H225.35802469135803 A4,4 0 0 1 229.35802469135803,204 V210 A4,4 0 0 1 225.35802469135803,214 H222 Z" fill="var(--series-1)"/><text x="237.35802469135803" y="211" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>阿斯麦 命中 2 条</title><text x="210" y="235" text-anchor="end" font-size="12" fill="var(--ink-2)">阿斯麦</text><path d="M222,224 H225.35802469135803 A4,4 0 0 1 229.35802469135803,228 V234 A4,4 0 0 1 225.35802469135803,238 H222 Z" fill="var(--series-1)"/><text x="237.35802469135803" y="235" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>台积电 命中 2 条</title><text x="210" y="259" text-anchor="end" font-size="12" fill="var(--ink-2)">台积电</text><path d="M222,248 H225.35802469135803 A4,4 0 0 1 229.35802469135803,252 V258 A4,4 0 0 1 225.35802469135803,262 H222 Z" fill="var(--series-1)"/><text x="237.35802469135803" y="259" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>智谱 命中 2 条</title><text x="210" y="283" text-anchor="end" font-size="12" fill="var(--ink-2)">智谱</text><path d="M222,272 H225.35802469135803 A4,4 0 0 1 229.35802469135803,276 V282 A4,4 0 0 1 225.35802469135803,286 H222 Z" fill="var(--series-1)"/><text x="237.35802469135803" y="283" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>AMD 命中 2 条</title><text x="210" y="307" text-anchor="end" font-size="12" fill="var(--ink-2)">AMD</text><path d="M222,296 H225.35802469135803 A4,4 0 0 1 229.35802469135803,300 V306 A4,4 0 0 1 225.35802469135803,310 H222 Z" fill="var(--series-1)"/><text x="237.35802469135803" y="307" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">2</text></g><g><title>优必选 命中 1 条</title><text x="210" y="331" text-anchor="end" font-size="12" fill="var(--ink-2)">优必选</text><path d="M222,320 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,323.679012345679 V330.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,334 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="331" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>中国石油股份 命中 1 条</title><text x="210" y="355" text-anchor="end" font-size="12" fill="var(--ink-2)">中国石油股份</text><path d="M222,344 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,347.679012345679 V354.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,358 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="355" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>雅诗兰黛 命中 1 条</title><text x="210" y="379" text-anchor="end" font-size="12" fill="var(--ink-2)">雅诗兰黛</text><path d="M222,368 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,371.679012345679 V378.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,382 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="379" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>谷歌-A 命中 1 条</title><text x="210" y="403" text-anchor="end" font-size="12" fill="var(--ink-2)">谷歌-A</text><path d="M222,392 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,395.679012345679 V402.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,406 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="403" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Lumentum 命中 1 条</title><text x="210" y="427" text-anchor="end" font-size="12" fill="var(--ink-2)">Lumentum</text><path d="M222,416 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,419.679012345679 V426.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,430 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="427" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Oklo 命中 1 条</title><text x="210" y="451" text-anchor="end" font-size="12" fill="var(--ink-2)">Oklo</text><path d="M222,440 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,443.679012345679 V450.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,454 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="451" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>苹果 命中 1 条</title><text x="210" y="475" text-anchor="end" font-size="12" fill="var(--ink-2)">苹果</text><path d="M222,464 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,467.679012345679 V474.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,478 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="475" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>英伟达 命中 1 条</title><text x="210" y="499" text-anchor="end" font-size="12" fill="var(--ink-2)">英伟达</text><path d="M222,488 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,491.679012345679 V498.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,502 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="499" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>美的集团 A 命中 1 条</title><text x="210" y="523" text-anchor="end" font-size="12" fill="var(--ink-2)">美的集团 A</text><path d="M222,512 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,515.679012345679 V522.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,526 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="523" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>华虹半导体 命中 1 条</title><text x="210" y="547" text-anchor="end" font-size="12" fill="var(--ink-2)">华虹半导体</text><path d="M222,536 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,539.679012345679 V546.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,550 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="547" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Nebius 命中 1 条</title><text x="210" y="571" text-anchor="end" font-size="12" fill="var(--ink-2)">Nebius</text><path d="M222,560 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,563.679012345679 V570.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,574 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="571" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Circle 命中 1 条</title><text x="210" y="595" text-anchor="end" font-size="12" fill="var(--ink-2)">Circle</text><path d="M222,584 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,587.679012345679 V594.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,598 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="595" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>Celsius 命中 1 条</title><text x="210" y="619" text-anchor="end" font-size="12" fill="var(--ink-2)">Celsius</text><path d="M222,608 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,611.679012345679 V618.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,622 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="619" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>紫金矿业 A 命中 1 条</title><text x="210" y="643" text-anchor="end" font-size="12" fill="var(--ink-2)">紫金矿业 A</text><path d="M222,632 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,635.679012345679 V642.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,646 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="643" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><g><title>恒瑞医药 A 命中 1 条</title><text x="210" y="667" text-anchor="end" font-size="12" fill="var(--ink-2)">恒瑞医药 A</text><path d="M222,656 H222.0 A3.6790123456790123,3.6790123456790123 0 0 1 225.679012345679,659.679012345679 V666.320987654321 A3.6790123456790123,3.6790123456790123 0 0 1 222.0,670 H222 Z" fill="var(--series-1)"/><text x="233.679012345679" y="667" font-size="12" fill="var(--ink-muted)" style="font-variant-numeric:tabular-nums">1</text></g><line x1="222" y1="4" x2="222" y2="684" stroke="var(--axis)" stroke-width="1"/></svg>
 <figcaption>只列出有异常命中的标的，横轴为异常条数。</figcaption>
 
 <h2>五、本期重点问题</h2>
@@ -326,7 +352,7 @@
   <td class="mono">DQ-CA-004</td>
   <td>自算复权序列整体偏离</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="num">4</td>
+  <td class="num">3</td>
   <td class="wide dim">从 DQ-CA-001 拆出来的。根因和影响范围要分开报：根因一条，用于定位和修复；影响范围一条，用于判断这只标的的历史数据还能不能用。</td>
 </tr>
 
@@ -334,7 +360,7 @@
   <td class="mono">DQ-CRS-001</td>
   <td>跨市场折算价差超阈值</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="num">0</td>
+  <td class="num">1</td>
   <td class="wide dim">阈值按对子分别设定：双重主要上市如阿里、小鹏取 3%，ADR 溢价常态化的台积电取 25%，A+H 溢价属正常现象所以放到 60% 以上，监控的是溢价突变而非溢价本身。</td>
 </tr>
 
@@ -382,7 +408,7 @@
   <td class="mono">DQ-PRC-001</td>
   <td>OHLC 逻辑越界</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="num">6</td>
+  <td class="num">5</td>
   <td class="wide dim">最基础的自洽性检查。这条规则刻意扫描全部数据源而不只是主源，因为它是判断一个新接入的源干不干净最快的办法。接入 akshare 后立刻命中 2 条：腾讯 C=445.39999 比 L=445.4 小、阿里 C=130.60001 比 H=130.6 大，差值都在一亿分之一量级，是浮点存储误差不是数据错误。零容忍地比较浮点数必然伪报，因此加入 1e-6 的相对容忍带。真正的 OHLC 越界差值至少在分位上，不会被这个容忍带掩盖。</td>
 </tr>
 
@@ -406,7 +432,7 @@
   <td class="mono">DQ-PRC-004</td>
   <td>交易日序列断档</td>
   <td><span class="sev P2">P2</span></td>
-  <td class="num">6</td>
+  <td class="num">7</td>
   <td class="wide dim">长假会误报，所以定为 P2 观察级。真正要抓的是长期停牌和历史断层，比如 Nebius 前身停牌两年多后复牌改代码这种情况。</td>
 </tr>
 
@@ -438,7 +464,7 @@
   <td class="mono">DQ-SRC-001</td>
   <td>两源收盘价不一致</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="num">145</td>
+  <td class="num">143</td>
   <td class="wide dim">跨源域的第一条规则，也是这个域存在的理由。阈值取 0.5% 而不是 0，因为两源的收盘价小数位精度和港股半日市收盘口径可能有细微差别，留出容忍带才能让真正的分歧浮出来。</td>
 </tr>
 
@@ -446,7 +472,7 @@
   <td class="mono">DQ-SRC-002</td>
   <td>两源成交量差异过大</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="num">145</td>
+  <td class="num">143</td>
   <td class="wide dim">成交量比收盘价更容易有口径差异，所以定 P1 而不是 P0。真正要抓的是某一源系统性地少算或多算，而不是个别日期的零星出入。</td>
 </tr>
 
@@ -454,7 +480,7 @@
   <td class="mono">DQ-SRC-003</td>
   <td>交易日在两源间不一致</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="num">0</td>
+  <td class="num">7</td>
   <td class="wide dim">只在两源重叠的日期区间内比对。副源只回溯 120 天，不限定区间的话会把副源尚未覆盖的历史全部报成缺失，那是噪声不是问题。</td>
 </tr>
 
