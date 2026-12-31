@@ -28,7 +28,7 @@
 <header class="top">
   <div class="top-inner">
     <div class="brand">mdesk<span>自选股事件与决策工作台</span></div>
-    <div class="stamp">数据截至 2026-12-30　生成于 2026-12-30 03:08</div>
+    <div class="stamp">数据截至 2026-12-31　生成于 2026-12-31 03:08</div>
   </div>
   <nav class="tabs">
     <span class="group-label">关注</span>
@@ -63,9 +63,9 @@
 </p>
 
 <div class="tiles">
-  <div class="tile"><div class="k">累计异常</div><div class="v">256</div>
+  <div class="tile"><div class="k">累计异常</div><div class="v">253</div>
     <div class="sub">去重后</div></div>
-  <div class="tile"><div class="k">待查</div><div class="v">253</div>
+  <div class="tile"><div class="k">待查</div><div class="v">250</div>
     <div class="sub">未填写处理意见</div></div>
   <div class="tile"><div class="k">已解释</div><div class="v">2</div>
     <div class="sub">原因查明，数字可用</div></div>
@@ -91,6 +91,17 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 <thead><tr><th>业务日</th><th>规则</th><th>级别</th><th>标的</th><th>说明</th>
   <th>状态</th><th>处理记录</th><th>处理时间</th></tr></thead>
 <tbody>
+
+<tr>
+  <td class="mono">2026-12-31</td>
+  <td class="mono dim">DQ-PRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name">美的集团 A</td>
+  <td class="wide">OHLC 越界 O=94.3 H=95.97 L=94.86 C=95.36（来源 yfinance）</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
 
 <tr>
   <td class="mono">2026-12-24</td>
@@ -229,7 +240,7 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono dim">DQ-CA-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name">汇丰控股</td>
-  <td class="wide">数据源自身不自洽：上报每股派息 0.767722 HKD，但其复权价隐含派息仅 0.07692，相差 9.981 倍</td>
+  <td class="wide">数据源自身不自洽：上报每股派息 0.765645 HKD，但其复权价隐含派息仅 0.07692，相差 9.954 倍</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -299,18 +310,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-11-02</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 151.2167 vs akshare 453.65，偏离 -66.667%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-11-02</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 134.385 vs akshare 1075.08，偏离 -87.5%</td>
@@ -320,12 +319,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-30</td>
+  <td class="mono">2026-11-02</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 143.8613 vs akshare 1150.89，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 151.2167 vs akshare 453.65，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -338,6 +337,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 157.17 vs akshare 471.51，偏离 -66.667%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-10-30</td>
+  <td class="mono dim">DQ-SRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+      </td>
+  <td class="wide">收盘价两源不一致：yfinance 143.8613 vs akshare 1150.89，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -395,9 +406,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-27</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 163.105 vs akshare 1304.84，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 170.3533 vs akshare 511.06，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -407,9 +418,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-27</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 170.3533 vs akshare 511.06，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 163.105 vs akshare 1304.84，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -467,18 +478,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-22</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 158.5633 vs akshare 475.69，偏离 -66.667%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-10-22</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 157.6163 vs akshare 1260.9301，偏离 -87.5%</td>
@@ -488,12 +487,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-21</td>
+  <td class="mono">2026-10-22</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 172.2775 vs akshare 1378.22，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 158.5633 vs akshare 475.69，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -512,12 +511,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-20</td>
+  <td class="mono">2026-10-21</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 170.6725 vs akshare 1365.38，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 172.2775 vs akshare 1378.22，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -530,6 +529,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 166.67 vs akshare 500.01，偏离 -66.667%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-10-20</td>
+  <td class="mono dim">DQ-SRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+      </td>
+  <td class="wide">收盘价两源不一致：yfinance 170.6725 vs akshare 1365.38，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -587,18 +598,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-15</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 171.57 vs akshare 514.71，偏离 -66.667%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-10-15</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 174.3537 vs akshare 1394.83，偏离 -87.5%</td>
@@ -608,12 +607,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-14</td>
+  <td class="mono">2026-10-15</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 173.14 vs akshare 519.42，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 171.57 vs akshare 514.71，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -632,12 +631,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-13</td>
+  <td class="mono">2026-10-14</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 185.2912 vs akshare 1482.33，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 173.14 vs akshare 519.42，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -656,12 +655,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-12</td>
+  <td class="mono">2026-10-13</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 185.9162 vs akshare 1487.33，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 185.2912 vs akshare 1482.33，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -680,12 +679,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-09</td>
+  <td class="mono">2026-10-12</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 197.7275 vs akshare 1581.8199，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 185.9162 vs akshare 1487.33，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -698,6 +697,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 186.4667 vs akshare 559.4，偏离 -66.667%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-10-09</td>
+  <td class="mono dim">DQ-SRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+      </td>
+  <td class="wide">收盘价两源不一致：yfinance 197.7275 vs akshare 1581.8199，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -755,9 +766,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-06</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 207.5575 vs akshare 1660.46，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 196.4833 vs akshare 589.45，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -767,9 +778,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-06</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 196.4833 vs akshare 589.45，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 207.5575 vs akshare 1660.46，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -803,9 +814,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-02</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 214.9987 vs akshare 1719.99，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 196.3 vs akshare 588.9，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -815,9 +826,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-02</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 196.3 vs akshare 588.9，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 214.9987 vs akshare 1719.99，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -851,9 +862,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-30</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 189.5467 vs akshare 568.64，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 217.4863 vs akshare 1739.89，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -863,9 +874,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-30</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 217.4863 vs akshare 1739.89，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 189.5467 vs akshare 568.64，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -899,18 +910,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-28</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 214.1113 vs akshare 1712.89，偏离 -87.5%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-28</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 186.93 vs akshare 560.79，偏离 -66.667%</td>
@@ -920,12 +919,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-25</td>
+  <td class="mono">2026-09-28</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 222.225 vs akshare 1777.8，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 214.1113 vs akshare 1712.89，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -944,12 +943,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-24</td>
+  <td class="mono">2026-09-25</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 219.2025 vs akshare 1753.62，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 222.225 vs akshare 1777.8，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -968,12 +967,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-23</td>
+  <td class="mono">2026-09-24</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 188.5733 vs akshare 565.72，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 219.2025 vs akshare 1753.62，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -992,12 +991,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-22</td>
+  <td class="mono">2026-09-23</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 190.9267 vs akshare 572.78，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 188.5733 vs akshare 565.72，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1010,6 +1009,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 235.88 vs akshare 1887.04，偏离 -87.5%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-22</td>
+  <td class="mono dim">DQ-SRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+      </td>
+  <td class="wide">收盘价两源不一致：yfinance 190.9267 vs akshare 572.78，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1067,9 +1078,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-17</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 201.7988 vs akshare 1614.39，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 173.0333 vs akshare 519.1，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1079,9 +1090,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-17</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 173.0333 vs akshare 519.1，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 201.7988 vs akshare 1614.39，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1115,9 +1126,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-15</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 191.3619 vs akshare 1530.895，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 166.2833 vs akshare 498.85，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1127,9 +1138,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-15</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 166.2833 vs akshare 498.85，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 191.3619 vs akshare 1530.895，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1163,18 +1174,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-11</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 175.69 vs akshare 527.07，偏离 -66.667%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-11</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 204.1687 vs akshare 1633.35，偏离 -87.5%</td>
@@ -1184,12 +1183,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-10</td>
+  <td class="mono">2026-09-11</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 172.4767 vs akshare 517.43，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 175.69 vs akshare 527.07，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1208,12 +1207,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-09</td>
+  <td class="mono">2026-09-10</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 177.3333 vs akshare 532.0，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 172.4767 vs akshare 517.43，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1226,6 +1225,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">收盘价两源不一致：yfinance 220.5213 vs akshare 1764.17，偏离 -87.5%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-09</td>
+  <td class="mono dim">DQ-SRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+      </td>
+  <td class="wide">收盘价两源不一致：yfinance 177.3333 vs akshare 532.0，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1259,33 +1270,33 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-04</td>
   <td class="mono dim">DQ-PRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/9868-HK.html">小鹏汽车-W</a>
-      </td>
-  <td class="wide">OHLC 越界 O=43.6 H=44.38 L=43.56 C=43.4（来源 akshare）</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-04</td>
-  <td class="mono dim">DQ-PRC-001</td>
-  <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/9992-HK.html">泡泡玛特</a>
-      </td>
-  <td class="wide">OHLC 越界 O=154.9 H=157.2 L=154.5 C=154.0（来源 akshare）</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-04</td>
-  <td class="mono dim">DQ-PRC-001</td>
-  <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/1347-HK.html">华虹半导体</a>
       </td>
   <td class="wide">OHLC 越界 O=122.2 H=122.6 L=110.1 C=109.7（来源 akshare）</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-04</td>
+  <td class="mono dim">DQ-PRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/2513-HK.html">智谱</a>
+      </td>
+  <td class="wide">OHLC 越界 O=1124.0 H=1146.0 L=1090.0 C=1075.0（来源 akshare）</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-04</td>
+  <td class="mono dim">DQ-PRC-001</td>
+  <td><span class="sev P0">P0</span></td>
+  <td class="name"><a href="../stock/9868-HK.html">小鹏汽车-W</a>
+      </td>
+  <td class="wide">OHLC 越界 O=43.6 H=44.38 L=43.56 C=43.4（来源 akshare）</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1307,21 +1318,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-04</td>
   <td class="mono dim">DQ-PRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/2513-HK.html">智谱</a>
+  <td class="name"><a href="../stock/9992-HK.html">泡泡玛特</a>
       </td>
-  <td class="wide">OHLC 越界 O=1124.0 H=1146.0 L=1090.0 C=1075.0（来源 akshare）</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-04</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 217.5 vs akshare 1740.0，偏离 -87.5%</td>
+  <td class="wide">OHLC 越界 O=154.9 H=157.2 L=154.5 C=154.0（来源 akshare）</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1340,12 +1339,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-03</td>
+  <td class="mono">2026-09-04</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 167.4 vs akshare 502.2，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 217.5 vs akshare 1740.0，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1364,12 +1363,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-02</td>
+  <td class="mono">2026-09-03</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 194.175 vs akshare 1553.4，偏离 -87.5%</td>
+  <td class="wide">收盘价两源不一致：yfinance 167.4 vs akshare 502.2，偏离 -66.667%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1388,24 +1387,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-01</td>
+  <td class="mono">2026-09-02</td>
   <td class="mono dim">DQ-SRC-001</td>
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">收盘价两源不一致：yfinance 192.1087 vs akshare 1536.87，偏离 -87.5%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-01</td>
-  <td class="mono dim">DQ-SRC-001</td>
-  <td><span class="sev P0">P0</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">收盘价两源不一致：yfinance 166.77 vs akshare 500.31，偏离 -66.667%</td>
+  <td class="wide">收盘价两源不一致：yfinance 194.175 vs akshare 1553.4，偏离 -87.5%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1417,7 +1404,7 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/9988-HK.html">阿里巴巴-W</a>
       </td>
-  <td class="wide">数据源自身不自洽：上报每股派息 1.029066 HKD，但其复权价隐含派息仅 0.131256，相差 7.84 倍</td>
+  <td class="wide">数据源自身不自洽：上报每股派息 1.029249 HKD，但其复权价隐含派息仅 0.131256，相差 7.842 倍</td>
   <td><span class="badge explained"><span class="dot"></span>已解释</span></td>
   <td class="dim wide">同 2025-06-11,同一根因,倍数同为 7.847</td>
   <td class="mono dim">2026-08-16 18:28</td>
@@ -1429,42 +1416,54 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td><span class="sev P0">P0</span></td>
   <td class="name"><a href="../stock/9988-HK.html">阿里巴巴-W</a>
       </td>
-  <td class="wide">数据源自身不自洽：上报每股派息 1.960125 HKD，但其复权价隐含派息仅 0.25，相差 7.841 倍</td>
+  <td class="wide">数据源自身不自洽：上报每股派息 1.960475 HKD，但其复权价隐含派息仅 0.25，相差 7.842 倍</td>
   <td><span class="badge explained"><span class="dot"></span>已解释</span></td>
   <td class="dim wide">数据源用美元派息金额(0.25 USD)扣减港币价格,应扣 1.96 HKD。复权价一律以自算 self_adj 为准</td>
   <td class="mono dim">2026-08-16 18:28</td>
 </tr>
 
 <tr>
-  <td class="mono">2026-12-30</td>
+  <td class="mono">2026-12-31</td>
   <td class="mono dim">DQ-CA-004</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/9988-HK.html">阿里巴巴-W</a>
       </td>
-  <td class="wide">全历史 494 个交易日中有 353 日复权价与数据源偏离，最大 2.199%，历史涨跌幅计算会受影响</td>
+  <td class="wide">全历史 494 个交易日中有 352 日复权价与数据源偏离，最大 2.199%，历史涨跌幅计算会受影响</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
 </tr>
 
 <tr>
-  <td class="mono">2026-12-30</td>
+  <td class="mono">2026-12-31</td>
   <td class="mono dim">DQ-CA-004</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name">汇丰控股</td>
-  <td class="wide">全历史 494 个交易日中有 455 日复权价与数据源偏离，最大 0.507%，历史涨跌幅计算会受影响</td>
+  <td class="wide">全历史 494 个交易日中有 454 日复权价与数据源偏离，最大 0.505%，历史涨跌幅计算会受影响</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
 </tr>
 
 <tr>
-  <td class="mono">2026-12-30</td>
+  <td class="mono">2026-12-31</td>
   <td class="mono dim">DQ-FUN-004</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/OKLO.html">Oklo</a>
       </td>
-  <td class="wide">市销率高达 1286.5，营收极小或口径存疑：Oklo</td>
+  <td class="wide">市销率高达 1236.9，营收极小或口径存疑：Oklo</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-12-31</td>
+  <td class="mono dim">DQ-FUN-004</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/2513-HK.html">智谱</a>
+      </td>
+  <td class="wide">市销率高达 111.2，营收极小或口径存疑：智谱</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1472,35 +1471,23 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 
 <tr>
   <td class="mono">2026-12-30</td>
-  <td class="mono dim">DQ-FUN-004</td>
-  <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/2513-HK.html">智谱</a>
-      </td>
-  <td class="wide">市销率高达 129.7，营收极小或口径存疑：智谱</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-12-29</td>
-  <td class="mono dim">DQ-CA-004</td>
-  <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">全历史 501 个交易日中有 464 日复权价与数据源偏离，最大 66.667%，历史涨跌幅计算会受影响</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-12-29</td>
   <td class="mono dim">DQ-CA-004</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">全历史 471 个交易日中有 445 日复权价与数据源偏离，最大 87.5%，历史涨跌幅计算会受影响</td>
+  <td class="wide">全历史 472 个交易日中有 445 日复权价与数据源偏离，最大 87.5%，历史涨跌幅计算会受影响</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-12-30</td>
+  <td class="mono dim">DQ-CA-004</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+      </td>
+  <td class="wide">全历史 501 个交易日中有 463 日复权价与数据源偏离，最大 66.667%，历史涨跌幅计算会受影响</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1738,9 +1725,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-30</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 56419200 vs akshare 18806411，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 139756800 vs akshare 17469616，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1750,9 +1737,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-30</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 139756800 vs akshare 17469616，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 56419200 vs akshare 18806411，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1774,18 +1761,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-29</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 19446000 vs akshare 6482009，相差 200.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-10-29</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 67868800 vs akshare 8483467，相差 700.0%</td>
@@ -1795,12 +1770,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-28</td>
+  <td class="mono">2026-10-29</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 74089600 vs akshare 9261177，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 19446000 vs akshare 6482009，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1819,12 +1794,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-27</td>
+  <td class="mono">2026-10-28</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 26054400 vs akshare 8684834，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 74089600 vs akshare 9261177，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1843,12 +1818,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-26</td>
+  <td class="mono">2026-10-27</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 53711200 vs akshare 6713850，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 26054400 vs akshare 8684834，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1861,6 +1836,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 27782400 vs akshare 9260767，相差 200.0%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-10-26</td>
+  <td class="mono dim">DQ-SRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+      </td>
+  <td class="wide">成交量两源差异：yfinance 53711200 vs akshare 6713850，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1966,9 +1953,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-19</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 68283200 vs akshare 8535315，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 28060800 vs akshare 9353556，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -1978,9 +1965,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-19</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 28060800 vs akshare 9353556，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 68283200 vs akshare 8535315，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2014,18 +2001,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-15</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 50011500 vs akshare 16670511，相差 200.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-10-15</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 106238400 vs akshare 13279788，相差 700.0%</td>
@@ -2035,12 +2010,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-14</td>
+  <td class="mono">2026-10-15</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 32701500 vs akshare 10900469，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 50011500 vs akshare 16670511，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2059,12 +2034,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-13</td>
+  <td class="mono">2026-10-14</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 67202400 vs akshare 8400228，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 32701500 vs akshare 10900469，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2083,12 +2058,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-12</td>
+  <td class="mono">2026-10-13</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 70431200 vs akshare 8803745，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 67202400 vs akshare 8400228，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2101,6 +2076,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 21585900 vs akshare 7195325，相差 200.0%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-10-12</td>
+  <td class="mono dim">DQ-SRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+      </td>
+  <td class="wide">成交量两源差异：yfinance 70431200 vs akshare 8803745，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2182,18 +2169,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-10-06</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 13297800 vs akshare 4432588，相差 200.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-10-06</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 52237600 vs akshare 6529665，相差 700.0%</td>
@@ -2203,12 +2178,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-05</td>
+  <td class="mono">2026-10-06</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 12699000 vs akshare 4232969，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 13297800 vs akshare 4432588，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2227,12 +2202,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-10-02</td>
+  <td class="mono">2026-10-05</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 20632200 vs akshare 6877361，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 12699000 vs akshare 4232969，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2245,6 +2220,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 65532000 vs akshare 8191285，相差 700.0%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-10-02</td>
+  <td class="mono dim">DQ-SRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+      </td>
+  <td class="wide">成交量两源差异：yfinance 20632200 vs akshare 6877361，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2302,18 +2289,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-29</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 47704000 vs akshare 5962973，相差 700.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-29</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 15394500 vs akshare 5131390，相差 200.0%</td>
@@ -2323,12 +2298,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-28</td>
+  <td class="mono">2026-09-29</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 53297600 vs akshare 6662117，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 47704000 vs akshare 5962973，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2341,6 +2316,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 22045500 vs akshare 7348500，相差 200.0%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-28</td>
+  <td class="mono dim">DQ-SRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+      </td>
+  <td class="wide">成交量两源差异：yfinance 53297600 vs akshare 6662117，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2374,18 +2361,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-24</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 14777700 vs akshare 4925878，相差 200.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-24</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 65853600 vs akshare 8231581，相差 700.0%</td>
@@ -2395,12 +2370,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-23</td>
+  <td class="mono">2026-09-24</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 29953200 vs akshare 9984393，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 14777700 vs akshare 4925878，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2413,6 +2388,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 61856000 vs akshare 7731885，相差 700.0%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-23</td>
+  <td class="mono dim">DQ-SRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+      </td>
+  <td class="wide">成交量两源差异：yfinance 29953200 vs akshare 9984393，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2446,9 +2433,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-21</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 83541600 vs akshare 10442661，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 23898300 vs akshare 7966102，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2458,9 +2445,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-21</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 23898300 vs akshare 7966102，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 83541600 vs akshare 10442661，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2494,18 +2481,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-17</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 20372100 vs akshare 6790710，相差 200.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-17</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 67844000 vs akshare 8480479，相差 700.0%</td>
@@ -2515,12 +2490,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-16</td>
+  <td class="mono">2026-09-17</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 59353600 vs akshare 7419153，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 20372100 vs akshare 6790710，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2539,12 +2514,12 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
 </tr>
 
 <tr>
-  <td class="mono">2026-09-15</td>
+  <td class="mono">2026-09-16</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 18042600 vs akshare 6014148，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 59353600 vs akshare 7419153，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2557,6 +2532,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 54991200 vs akshare 6873837，相差 700.0%</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-09-15</td>
+  <td class="mono dim">DQ-SRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+      </td>
+  <td class="wide">成交量两源差异：yfinance 18042600 vs akshare 6014148，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2614,9 +2601,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-10</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 19955100 vs akshare 6651704，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 69896800 vs akshare 8737120，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2626,9 +2613,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-10</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 69896800 vs akshare 8737120，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 19955100 vs akshare 6651704，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2662,9 +2649,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-08</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 26499300 vs akshare 8833115，相差 200.0%</td>
+  <td class="wide">成交量两源差异：yfinance 89597600 vs akshare 11199716，相差 700.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2674,9 +2661,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-09-08</td>
   <td class="mono dim">DQ-SRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">成交量两源差异：yfinance 89597600 vs akshare 11199716，相差 700.0%</td>
+  <td class="wide">成交量两源差异：yfinance 26499300 vs akshare 8833115，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2749,30 +2736,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="name"><a href="../stock/SNDK.html">闪迪</a>
       </td>
   <td class="wide">成交量两源差异：yfinance 71516800 vs akshare 8939609，相差 700.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-01</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SNDK.html">闪迪</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 93838400 vs akshare 11729776，相差 700.0%</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-09-01</td>
-  <td class="mono dim">DQ-SRC-002</td>
-  <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
-      </td>
-  <td class="wide">成交量两源差异：yfinance 24148500 vs akshare 8049542，相差 200.0%</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2923,9 +2886,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2025-04-09</td>
   <td class="mono dim">DQ-PRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/AAPL.html">苹果</a>
+  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
       </td>
-  <td class="wide">较前收盘 15.33%，达该标的近 67 日波动率(2.32%)的 6.6 倍，当日无公司行动记录可解释</td>
+  <td class="wide">较前收盘 18.57%，达该标的近 66 日波动率(2.69%)的 6.9 倍，当日无公司行动记录可解释</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2937,7 +2900,7 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/DIS.html">迪士尼</a>
       </td>
-  <td class="wide">较前收盘 11.89%，达该标的近 67 日波动率(1.9%)的 6.2 倍，当日无公司行动记录可解释</td>
+  <td class="wide">较前收盘 11.89%，达该标的近 66 日波动率(1.91%)的 6.2 倍，当日无公司行动记录可解释</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2947,9 +2910,9 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2025-04-09</td>
   <td class="mono dim">DQ-PRC-002</td>
   <td><span class="sev P1">P1</span></td>
-  <td class="name"><a href="../stock/SOXX.html">iShares 半导体 ETF</a>
+  <td class="name"><a href="../stock/AAPL.html">苹果</a>
       </td>
-  <td class="wide">较前收盘 18.57%，达该标的近 67 日波动率(2.67%)的 7.0 倍，当日无公司行动记录可解释</td>
+  <td class="wide">较前收盘 15.33%，达该标的近 66 日波动率(2.34%)的 6.5 倍，当日无公司行动记录可解释</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2961,18 +2924,7 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/AMD.html">AMD</a>
       </td>
-  <td class="wide">较前收盘 23.82%，达该标的近 67 日波动率(3.11%)的 7.7 倍，当日无公司行动记录可解释</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2025-04-07</td>
-  <td class="mono dim">DQ-PRC-002</td>
-  <td><span class="sev P1">P1</span></td>
-  <td class="name">汇丰控股</td>
-  <td class="wide">较前收盘 -14.75%，达该标的近 64 日波动率(1.17%)的 12.6 倍，当日无公司行动记录可解释</td>
+  <td class="wide">较前收盘 23.82%，达该标的近 66 日波动率(3.13%)的 7.6 倍，当日无公司行动记录可解释</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2984,7 +2936,18 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/0857-HK.html">中国石油股份</a>
       </td>
-  <td class="wide">较前收盘 -15.56%，达该标的近 64 日波动率(1.22%)的 12.7 倍，当日无公司行动记录可解释</td>
+  <td class="wide">较前收盘 -15.56%，达该标的近 63 日波动率(1.22%)的 12.7 倍，当日无公司行动记录可解释</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2025-04-07</td>
+  <td class="mono dim">DQ-PRC-002</td>
+  <td><span class="sev P1">P1</span></td>
+  <td class="name">汇丰控股</td>
+  <td class="wide">较前收盘 -14.75%，达该标的近 63 日波动率(1.18%)的 12.5 倍，当日无公司行动记录可解释</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -2996,19 +2959,19 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td><span class="sev P1">P1</span></td>
   <td class="name"><a href="../stock/DIS.html">迪士尼</a>
       </td>
-  <td class="wide">较前收盘 -9.24%，达该标的近 63 日波动率(1.42%)的 6.5 倍，当日无公司行动记录可解释</td>
+  <td class="wide">较前收盘 -9.24%，达该标的近 62 日波动率(1.43%)的 6.5 倍，当日无公司行动记录可解释</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
 </tr>
 
 <tr>
-  <td class="mono">2026-12-30</td>
+  <td class="mono">2026-12-31</td>
   <td class="mono dim">DQ-FUN-003</td>
   <td><span class="sev P2">P2</span></td>
   <td class="name"><a href="../stock/ASML.html">阿斯麦</a>
       </td>
-  <td class="wide">估值超出常规区间 PE=33.8 PB=1180.9：阿斯麦</td>
+  <td class="wide">估值超出常规区间 PE=33.7 PB=1174.3：阿斯麦</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
   <td class="mono dim">—</td>
@@ -3029,28 +2992,6 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-02-24</td>
   <td class="mono dim">DQ-PRC-004</td>
   <td><span class="sev P2">P2</span></td>
-  <td class="name">美的集团 A</td>
-  <td class="wide">与上一交易日 2026-02-13 间隔 11 个自然日</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-02-24</td>
-  <td class="mono dim">DQ-PRC-004</td>
-  <td><span class="sev P2">P2</span></td>
-  <td class="name">恒瑞医药 A</td>
-  <td class="wide">与上一交易日 2026-02-13 间隔 11 个自然日</td>
-  <td><span class="badge open"><span class="dot"></span>待查</span></td>
-  <td class="dim wide">—</td>
-  <td class="mono dim">—</td>
-</tr>
-
-<tr>
-  <td class="mono">2026-02-24</td>
-  <td class="mono dim">DQ-PRC-004</td>
-  <td><span class="sev P2">P2</span></td>
   <td class="name">紫金矿业 A</td>
   <td class="wide">与上一交易日 2026-02-13 间隔 11 个自然日</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
@@ -3062,7 +3003,29 @@ ignored（确认为正常现象）。填了 explained 之后，日常视图里�
   <td class="mono">2026-02-24</td>
   <td class="mono dim">DQ-PRC-004</td>
   <td><span class="sev P2">P2</span></td>
+  <td class="name">美的集团 A</td>
+  <td class="wide">与上一交易日 2026-02-13 间隔 11 个自然日</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-02-24</td>
+  <td class="mono dim">DQ-PRC-004</td>
+  <td><span class="sev P2">P2</span></td>
   <td class="name">中芯国际 A</td>
+  <td class="wide">与上一交易日 2026-02-13 间隔 11 个自然日</td>
+  <td><span class="badge open"><span class="dot"></span>待查</span></td>
+  <td class="dim wide">—</td>
+  <td class="mono dim">—</td>
+</tr>
+
+<tr>
+  <td class="mono">2026-02-24</td>
+  <td class="mono dim">DQ-PRC-004</td>
+  <td><span class="sev P2">P2</span></td>
+  <td class="name">恒瑞医药 A</td>
   <td class="wide">与上一交易日 2026-02-13 间隔 11 个自然日</td>
   <td><span class="badge open"><span class="dot"></span>待查</span></td>
   <td class="dim wide">—</td>
